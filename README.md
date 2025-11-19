@@ -1,0 +1,1 @@
+Req: django djangorestframework django-cors-headers whitenoise
